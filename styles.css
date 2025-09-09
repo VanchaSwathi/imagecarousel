@@ -1,0 +1,7 @@
+main{
+    height: 60vh;
+    display: flex;
+}
+main img{
+    width: 98%;
+}
